@@ -5,7 +5,6 @@ selected:
   url: 'https://tianjianl.github.io/blog/hackbench/'
   dataset: 'https://huggingface.co/datasets/facebook/hackbench'
   image: 'assets/img/hackbench12.png'
-  image_cols: 5  # wide overview figure; default image column is 3 of 12
   abstract: 'We introduce HackBench, a benchmark for detecting and localizing reward hacking in long autoresearch trajectories. It combines naturally occurring and synthetically injected hacks with audited command-level labels; evaluations show that even frontier language models miss many hacks.'
 - title: 'Self-Compacting Language Model Agents'
   authors: 'Tianjian Li, Jingyu Zhang, William Jurayj, Xi Wang, Chuanyang Jin, Mehrdad Farajtabar, Eric Nalisnick, Daniel Khashabi'
