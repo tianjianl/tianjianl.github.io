@@ -1,6 +1,6 @@
 selected:
 - title: 'HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents'
-  authors: 'Tianjian Li, Seungone Kim, Eryk Helenowski, Jason Weston, Ilia Kulikov, Jack Lanchantin, Weizhe Yuan'
+  authors: 'Tianjian Li, Seungone Kim, Winnie Yang, Eryk Helenowski, Ilia Kulikov, Pedro Rodriguez, Jack Lanchantin, Jason Weston, Weizhe Yuan'
   venue: 'Blog post, October 2026'
   url: 'https://tianjianl.github.io/blog/hackbench/'
   dataset: 'https://huggingface.co/datasets/facebook/hackbench'
