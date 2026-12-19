@@ -29,6 +29,14 @@ selected:
   abstract: 'We propose Error Norm Truncation, a robust training objective that down-weights noisy training examples using a more accurate estimate of sample quality than the loss alone. It improves the quality and robustness of text generation models across machine translation, summarization, and language modeling.'
 
 full:
+- title: 'Sparse Attention with Entropy-Triggered KV Refresh'
+  authors: 'Yilin Guan, Sungwon Kim, Tianjian Li, Daniel Khashabi'
+  venue: 'arXiv preprint'
+  url: 'https://arxiv.org/abs/2611.38285'
+- title: 'Into the Unknown: Benchmarking AI Agents on Open Scientific Research Problems'
+  authors: 'Seungone Kim, Jiayi Geng, Young-Jun Lee, Bo Liu, Juyoung Suk, ..., Tianjian Li, ..., Akari Asai, Graham Neubig, Sean Welleck (28 authors)'
+  venue: 'arXiv preprint'
+  url: 'https://arxiv.org/abs/2610.19159'
 - title: 'Aligning Autoresearch: Co-Improvement between Agents and Humans'
   authors: 'Tianjian Li, Chuanyang Jin, Seungone Kim, Tong Chen, John Hoffman, Yoram Bachrach, Pedro Rodriguez, Ping Yu, Eryk Helenowski, Swarnadeep Saha, Jack Lanchantin, Weizhe Yuan, Ilia Kulikov, Jason Weston'
   venue: 'arXiv preprint'
@@ -57,7 +65,7 @@ full:
   authors: 'Niyati Bafna, Tianjian Li, Kenton Murray, David R. Mortensen, David Yarowsky, Hale Sirin, Daniel Khashabi'
   venue: 'IJCNLP-AACL 2025'
   url: 'https://aclanthology.org/2025.ijcnlp-long.83/'
-- title: 'The Flaw of Averages: Measuring Benchmark-Level Distributional Robustness'
+- title: 'The Flaw of Averages: Quantifying Uniformity of Performance on Benchmarks'
   authors: 'Arda Uzunoglu, Tianjian Li, Daniel Khashabi'
   venue: 'EMNLP 2026'
   url: 'https://arxiv.org/abs/2509.25671'
